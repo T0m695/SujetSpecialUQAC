@@ -1,0 +1,5 @@
+
+> reseau-social-interne@1.0.0 start
+> node server.js
+
+Réseau social interne démarré sur http://localhost:3000
